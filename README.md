@@ -5,14 +5,10 @@
 [<img alt="Linux directory?" src="/linux-directory.gif">](https://www.youtube.com/watch?v=dQw4w9WgXcQ)![enhanced HTML](/gethtmlnow.gif)![tested on firefox](/firefox4.gif)![finger of god](/fingerofgod.gif)![any browser](/anybrowser2.gif)
 <br>
 <samp>
-  <b>currently:</b>
-  <br>
-  technical product manager @ [binsentry](https://www.binsentry.com/)
-  <br></br>
+<br>
   <b>previously:</b>
   <br>
-    software engineering student @ the [university of waterloo](https://uwaterloo.ca/future-students/programs/software-engineering)
- / demo solutions engineer intern @ [replicant](https://www.replicant.com/) / technical marketing - application engineer intern @ [untether ai](https://www.untether.ai/) / developer advocate intern @ [mattermost](https://mattermost.com/) / developer intern @ [nuclear promise x](https://www.npxinnovation.ca/) / backend developer @ [hack the north](https://hackthenorth.com/) / x2 software engineering intern @ [bluescape](https://www.bluescape.com/) / technical project manager @ enghack / 1.22 release shadow @ [kubernetes](https://kubernetes.io/)
+      technical product manager @ [binsentry](https://www.binsentry.com/) / software engineering student @ the [university of waterloo](https://uwaterloo.ca/future-students/programs/software-engineering) / demo solutions engineer intern @ [replicant](https://www.replicant.com/) / technical marketing - application engineer intern @ [untether ai](https://www.untether.ai/) / developer advocate intern @ [mattermost](https://mattermost.com/) / developer intern @ [nuclear promise x](https://www.npxinnovation.ca/) / backend developer @ [hack the north](https://hackthenorth.com/) / x2 software engineering intern @ [bluescape](https://www.bluescape.com/) / technical project manager @ enghack / 1.22 release shadow @ [kubernetes](https://kubernetes.io/)
   <br></br>
   ![stars divider](/dividerstars.gif)
   <br>
