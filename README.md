@@ -15,4 +15,4 @@
   "computer scientists have so far worked on developing powerful programming languages that make it possible to solve the technical problems of computation. little effort has gone toward devising the languages of interaction." - <i>donald norman, the design of everyday things ch. 6, 1988</i> 
   <br></br>
 </samp>
-![Simran's GitHub Stats](https://github-stats-extended-deploym-git-11cc40-simran-thinds-projects.vercel.app/api?username=simcard0000&count_private=true&show_icons=true&bg_color=-30,e83f60,f27168,f7a276,f7d256,f8d5ae&include_all_commits=true&title_color=fff&text_color=fff&icon_color=fff&hide=issues,contribs)
+![Simran's GitHub Stats](https://github-stats-extended-deployment.vercel.app/api?username=simcard0000&count_private=true&show_icons=true&bg_color=-30,e83f60,f27168,f7a276,f7d256,f8d5ae&include_all_commits=true&title_color=fff&text_color=fff&icon_color=fff&hide=issues,contribs)
