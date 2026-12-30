@@ -1,5 +1,5 @@
 <img align="left" src="/avatar-x3.png">
-<samp> 🌼 hello friends! welcome to my github :)</samp>
+<samp> 🌼 hello friends! welcome to my github :) looking for new adventures and opportunities 👀</samp>
 <br></br>
 
 [<img alt="Linux directory?" src="/linux-directory.gif">](https://www.youtube.com/watch?v=dQw4w9WgXcQ)![enhanced HTML](/gethtmlnow.gif)![tested on firefox](/firefox4.gif)![finger of god](/fingerofgod.gif)![any browser](/anybrowser2.gif)
